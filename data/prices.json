@@ -5,7 +5,7 @@
   {
    "sym": "BRENT",
    "name": "Brent",
-   "price": 88.22,
+   "price": 87.94,
    "prev": 90.65,
    "time_utc": "2026-12-24T18:43:37Z",
    "spark": [
@@ -35,7 +35,7 @@
   {
    "sym": "WTI",
    "name": "WTI",
-   "price": 80.93,
+   "price": 80.63,
    "prev": 81.29,
    "time_utc": "2026-12-24T18:44:59Z",
    "spark": [
@@ -63,5 +63,5 @@
    ]
   }
  ],
- "updated_utc": "2026-12-26T19:39:59Z"
+ "updated_utc": "2026-12-26T23:36:27Z"
 }
